@@ -1,0 +1,6 @@
+{
+  "name": "Aalam School Dashboard",
+  "description": "A premium student and teacher management system dashboard built for Aalam International School, Thozhupedu by Yathendhiran, Class 10.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
